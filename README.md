@@ -1,20 +1,26 @@
 # DemoBlock Duo
 
-A browser-based pixel-art platform adventure built with vanilla HTML, CSS and JavaScript.
+A pixel-art cosmic platform game, built with vanilla HTML/CSS/JavaScript.
 
-## Run locally
-Open `index.html` in a modern browser. No build step or package installation is required.
+## Play
+Open the Vercel deployment. The game opens directly at its game menu.
 
-## Deploy
-The repository is configured for Vercel static hosting. Import the GitHub repository or connect it to an existing Vercel project. Every push to `main` can trigger a deployment.
+## Features
+- Direct game menu with Play, Wardrobe, Multiplayer and Split Screen.
+- 50 generated platform levels with increasing variation.
+- 10 cosmic ranks: Polvere Stellare, Luna, Cometa, Nebulosa, Pulsar, Quasar, Supernova, Galassia, Astra, Cosmo.
+- Three collectible crystals per level and a gem reward on each first completion.
+- Persistent progress, unlocked levels, gem wallet and owned cosmetics using browser localStorage.
+- Ten color-blended blob/panzerotto skins purchasable with gems; separate accessory shop with extra gem prices.
+- Single player, local two-player split screen, and peer-to-peer online room mode.
+- Keyboard and touch controls.
 
 ## Controls
-- Move: A / D or arrow keys
-- Jump: W, Up Arrow or Space
-- Touch controls are available on small screens.
+Player 1: A/D or arrows to move, W/Up/Space to jump.
+Player 2 in split-screen: J/L to move, I to jump.
+Touch buttons appear on supported small screens.
 
 ## Multiplayer
-The optional room mode uses PeerJS for browser-to-browser data connections. Create a room and share its six-character code. A remote character is drawn only after state data is received from an actual peer. The public PeerJS signaling service is used; connectivity depends on the network and NAT/firewall configuration. No game server or paid API is included.
+Online mode uses PeerJS public signaling. Create a room and share its code. The remote creature is rendered only after peer state data arrives. Connection quality depends on NAT/firewall/network conditions and the public signaling service. No paid APIs or dedicated game server are used.
 
-## Notes
-This is an early playable demo: three handcrafted levels, crystal collection, hazards, exit gates, character color selection, keyboard/touch controls and peer-to-peer room connection.
+Progress is saved in the current browser profile. Clearing site data resets local progress.
