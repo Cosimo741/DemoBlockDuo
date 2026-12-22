@@ -1,26 +1,23 @@
 # DemoBlock Duo
 
-A pixel-art cosmic platform game, built with vanilla HTML/CSS/JavaScript.
-
-## Play
-Open the Vercel deployment. The game opens directly at its game menu.
+A browser-based cosmic pixel-art platform game.
 
 ## Features
-- Direct game menu with Play, Wardrobe, Multiplayer and Split Screen.
-- 50 generated platform levels with increasing variation.
-- 10 cosmic ranks: Polvere Stellare, Luna, Cometa, Nebulosa, Pulsar, Quasar, Supernova, Galassia, Astra, Cosmo.
-- Three collectible crystals per level and a gem reward on each first completion.
-- Persistent progress, unlocked levels, gem wallet and owned cosmetics using browser localStorage.
-- Ten color-blended blob/panzerotto skins purchasable with gems; separate accessory shop with extra gem prices.
-- Single player, local two-player split screen, and peer-to-peer online room mode.
+- Direct game menu: Play, Wardrobe, Multiplayer and Split Screen.
+- 50 progressively generated platform levels.
+- 10 cosmic ranks, from Polvere Stellare to Supernova.
+- Earn gems by completing levels.
+- Unlock color-blended creature skins and extra accessories.
+- Local split-screen mode with two players on one device.
+- Online rooms using PeerJS for browser-to-browser state sync.
 - Keyboard and touch controls.
+- Progress, gems and cosmetics saved in the browser's local storage.
 
-## Controls
-Player 1: A/D or arrows to move, W/Up/Space to jump.
-Player 2 in split-screen: J/L to move, I to jump.
-Touch buttons appear on supported small screens.
+## Run
+Open `index.html` in a modern browser. No build step or package installation is required.
 
-## Multiplayer
-Online mode uses PeerJS public signaling. Create a room and share its code. The remote creature is rendered only after peer state data arrives. Connection quality depends on NAT/firewall/network conditions and the public signaling service. No paid APIs or dedicated game server are used.
+## Multiplayer note
+Online rooms use the public PeerJS signaling service. Connectivity depends on network and NAT/firewall configuration. No paid game API or dedicated game server is included.
 
-Progress is saved in the current browser profile. Clearing site data resets local progress.
+## Progression
+The game contains 50 level configurations and 10 gem-threshold ranks. Gem rewards and unlocked cosmetics are stored locally in the browser; this version does not yet use account-based cloud saves or an authoritative anti-cheat server.
